@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+  <!-- Left panel -->
+  <div class="left-panel">
+    <div class="city"><i class="fa-solid fa-location-dot"></i> <span id="place-name">Loading...</span></div>
+    <div class="small-text" id="today-date"></div>
+    <div class="temp" id="current-temp">--°</div>
+    <div class="weather-icon" id="weather-desc"><i class="fa-solid fa-sun"></i> --</div>
+    <div class="sun-times">
+      <p id="sunrise">🌅 --:--</p>
+      <p id="sunset">🌇 --:--</p>
+    </div>
+  </div>
+
+  <!-- Right panel -->
+  <div class="right-panel">
+    <h2>Welcome back!</h2>
+    <p>Check out today's weather information</p>
+
+    <!-- Hourly forecast -->
+    <div class="card">
+      <h3>Upcoming Hours</h3>
+      <canvas id="hourlyChart" width="400" height="150"></canvas>
+    </div>
+
+    <!-- Weather details -->
+    <div class="cards">
+      <div class="card"><h3>Humidity</h3><p id="humidity">--%</p></div>
+      <div class="card"><h3>Wind</h3><p id="wind">-- km/h</p></div>
+      <div class="card"><h3>Precipitation</h3><p id="precipitation">-- cm</p></div>
+      <div class="card"><h3>UV Index</h3><p id="uv-index">--</p></div>
+      <div class="card"><h3>Feels like</h3><p id="feels-like">--°</p></div>
+      <div class="card"><h3>Chance of Rain</h3><p id="chance-rain">--%</p></div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
